@@ -1,0 +1,17 @@
+{
+  "name": "music-ai-udec",
+  "version": "1.0.0",
+  "description": "Landing page Music AI UdeC — academia de música con IA",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0",
+    "vitest": "^3.0.0"
+  }
+}

@@ -1,0 +1,22 @@
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-full);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.theme-toggle:hover {
+  background: var(--blue-primary);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.theme-toggle__icon {
+  line-height: 1;
+}

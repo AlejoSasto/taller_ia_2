@@ -1,0 +1,23 @@
+.song-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.song-list__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.song-list__item::before {
+  content: "♪";
+  color: var(--blue-primary);
+  font-size: 0.75rem;
+}
+
+.song-list__item:hover {
+  color: var(--blue-primary);
+}

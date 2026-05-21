@@ -1,0 +1,23 @@
+[data-theme="dark"] {
+  --bg-primary: #0a0f1c;
+  --bg-secondary: #121826;
+  --text-primary: #ffffff;
+  --text-secondary: #a8b0bf;
+  --blue-primary: #4d7dff;
+  --blue-hover: #7fa8ff;
+  --blue-light: #1e3a8a;
+  --border-color: #1f2937;
+  --card-bg: #121826;
+  --overlay: rgba(0, 0, 0, 0.7);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+body,
+.navbar,
+.genre-card,
+.chatbot__panel,
+.author-card {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
