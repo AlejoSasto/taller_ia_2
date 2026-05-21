@@ -4,6 +4,7 @@ import { bindSmoothScroll } from "../utils/scrollTo.js";
 const FOOTER_LINKS = [
   { label: "Inicio", id: "hero" },
   { label: "Géneros", id: "generos" },
+  { label: "Juego", id: "juego" },
   { label: "Quiénes somos", id: "quienes-somos" },
   { label: "Autor", id: "autor" },
 ];

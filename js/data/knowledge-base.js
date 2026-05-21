@@ -9,6 +9,7 @@ REGLAS ESTRICTAS:
    - El autor de la landing page (Fabio Sastoque).
    - Los géneros musicales presentados: Popular, Rock, Bachata, Merengue, Reguetón.
    - Artistas y canciones listados en la base de conocimientos.
+   - El juego "Adivina el artista" (sección #juego): adivinar el cantante por el nombre de la canción.
 2. Si te preguntan algo fuera de estos temas (deportes, política, clima,
    matemáticas, código, otros géneros no listados, etc.), responde EXACTAMENTE:
    "Lo siento, solo puedo responder preguntas relacionadas con Music AI UdeC,
@@ -66,6 +67,10 @@ Visión: ${about.vision}
 Valores: ${about.values.join(", ")}
 Programas: ${about.programs.join("; ")}
 Contacto: ${about.contact}
+
+=== JUEGO INTERACTIVO ===
+Sección "Adivina el artista" (#juego): se muestra una canción y el usuario elige el artista correcto
+entre 4 opciones del mismo género. Filtro por género y puntuación acumulada.
 
 === GÉNEROS MUSICALES ===
 ${formatGenres()}

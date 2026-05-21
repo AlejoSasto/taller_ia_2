@@ -5,6 +5,7 @@ import { createThemeToggle } from "./ThemeToggle.js";
 const NAV_ITEMS = [
   { label: "Inicio", id: "hero" },
   { label: "Géneros", id: "generos" },
+  { label: "Juego", id: "juego" },
   { label: "Quiénes somos", id: "quienes-somos" },
   { label: "Autor", id: "autor" },
   { label: "Chatbot", id: "chatbot" },

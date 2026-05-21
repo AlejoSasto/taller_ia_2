@@ -1,7 +1,10 @@
-const PLACEHOLDER = "/images/placeholder.svg";
-
 function artist(name, songs) {
-  return { name, image: PLACEHOLDER, songs };
+  const seed = encodeURIComponent(name.replace(/\s/g, "-"));
+  return {
+    name,
+    image: `https://picsum.photos/seed/${seed}/200/200`,
+    songs,
+  };
 }
 
 export const genres = [

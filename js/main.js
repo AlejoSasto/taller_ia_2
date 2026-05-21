@@ -5,6 +5,7 @@ import { createHero } from "./components/Hero.js";
 import { createGenreSection } from "./components/GenreSection.js";
 import { createAboutSection } from "./components/AboutSection.js";
 import { createAuthorSection } from "./components/AuthorSection.js";
+import { createMusicGameSection } from "./components/MusicGameSection.js";
 import { createChatbot } from "./components/Chatbot.js";
 import { createFooter } from "./components/Footer.js";
 
@@ -18,6 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
   main.append(
     createHero(),
     createGenreSection(),
+    createMusicGameSection(),
     createAboutSection(),
     createAuthorSection()
   );

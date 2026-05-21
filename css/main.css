@@ -11,6 +11,7 @@
 @import url("components/_song-list.css");
 @import url("components/_author-card.css");
 @import url("components/_chatbot.css");
+@import url("components/_music-game.css");
 
 #app {
   min-height: 100vh;
